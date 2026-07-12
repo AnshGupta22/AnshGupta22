@@ -48,4 +48,5 @@ Right now I'm going deeper into Data Science & Analytics. I'm also refining how 
 ## Connect
 
 LinkedIn: https://www.linkedin.com/in/anshgxpta
+
 Email: anshgxpta.22@gmail.com

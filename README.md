@@ -24,7 +24,6 @@ I'm a data-focused developer who loves turning messy, real-world data into clean
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnshGupta22&show_icons=true&theme=dark)
 [![GitHub Streak](https://streak-stats.demolab.com?user=AnshGupta22&theme=dark)](https://git.io/streak-stats)
-![](https://komarev.com/ghpvc/?username=AnshGupta22&color=blue)
 
 ---
 
